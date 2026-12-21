@@ -6,4 +6,5 @@ Hey, I'm Blue, Running Linux running CachyOS (KDE Plasma). Not a programmer, mos
 
 ### Projects
 
+- [**plasma-wallpicker**](https://github.com/BlueCatsz/plasma-wallpicker) — Fast, zero-Python C++20 + Qt6/QML Wayland Layer-Shell horizontal accordion wallpaper carousel for KDE Plasma 6.
 - [**ph-proton-launcher**](https://github.com/BlueCatsz/ph-proton-launcher) — Small Linux launcher for running Process Hacker / System Informer inside a running Steam Proton prefix.
